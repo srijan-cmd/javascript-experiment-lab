@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Record Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Student Record Explorer</h1>
+        <p>Manage and explore student academic records.</p>
+
+        <section>
+            <h2>Add Student</h2>
+
+            <form id="studentForm">
+                <input type="text" id="studentName" placeholder="Student Name" required>
+
+                <input type="text" id="subject" placeholder="Subject" required>
+
+                <input type="number" id="mark" placeholder="Mark (0-100)" min="0" max="100" required>
+
+                <button type="submit">Add Student</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Student Summary</h2>
+
+            <p>Total Students: <span id="totalStudents">0</span></p>
+            <p>Average Mark: <span id="averageMark">0</span></p>
+            <p>Highest Mark: <span id="highestMark">0</span></p>
+        </section>
+
+        <section>
+            <h2>Search Records</h2>
+
+            <input type="text" id="searchInput" placeholder="Search by name or subject">
+        </section>
+
+        <section>
+            <h2>Student Records</h2>
+
+            <div id="studentList"></div>
+        </section>
+
+        <section>
+            <h2>File Handling</h2>
+
+            <button id="exportBtn">Export JSON</button>
+
+            <input type="file" id="importFile" accept=".json">
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

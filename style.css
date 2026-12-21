@@ -1,0 +1,65 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: black;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: black;
+}
+
+h2 {
+    color: black;
+    border-bottom: 1px solid black;
+    padding-bottom: 8px;
+}
+
+p {
+    color: black;
+}
+
+section {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid black;
+}
+
+input {
+    padding: 9px;
+    margin: 5px;
+    border: 1px solid black;
+    border-radius: 0;
+}
+
+button {
+    padding: 9px 14px;
+    margin: 5px;
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: black;
+    color: white;
+}
+
+#studentList {
+    margin-top: 10px;
+}
+
+.student-card {
+    border-bottom: 1px solid #999;
+    padding: 10px;
+}
